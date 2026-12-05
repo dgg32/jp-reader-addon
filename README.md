@@ -11,7 +11,7 @@ sidebar (Ingress), behind your HA login. No port is opened.
 3. In its **Configuration** tab, paste your OpenCode API key and press **Save**.
 4. On the **Info** tab, turn on **Show in sidebar** (and **Auto update** if you like), then press **Start**.
 
-Images are built for `aarch64` (Raspberry Pi 4/5) and `amd64`.
+The image is built for `aarch64` only (Raspberry Pi 4/5 and other 64-bit ARM boards).
 
 This repository only holds the add-on's description; it is updated automatically on every release.
 

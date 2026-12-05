@@ -6,7 +6,6 @@ slug: jp_reader
 description: Japanese reader with furigana, Jitendex lookup, translation and chat
 arch:
   - aarch64
-  - amd64
 init: false
 startup: application
 boot: auto
