@@ -1,0 +1,38 @@
+# Home Assistant add-on: 読む Japanese reader. See ha-addon/README.md for installing it.
+name: 読む Japanese Reader
+version: "1.7.1"
+image: ghcr.io/dgg32/jp-reader-addon-{arch}
+slug: jp_reader
+description: Japanese reader with furigana, Jitendex lookup, translation and chat
+arch:
+  - aarch64
+  - amd64
+init: false
+startup: application
+boot: auto
+# Opens from HA's sidebar, behind HA's login. No port is published.
+ingress: true
+ingress_port: 8787
+panel_icon: mdi:book-open-page-variant
+panel_title: 読む
+# The dictionary is read from the image, not /data; these only keep leftovers of older versions (up to 1.2
+# copied it into /data) and the speech cache out of HA backups. Pins stay in.
+backup_exclude:
+  - "*.sqlite"
+  - "*.tmp"
+  - "tts"
+options:
+  opencode_api_key: ""
+  opencode_model: gpt-6-luna
+  opencode_reasoning_effort: low
+  ai_suggest: true
+  ai_sense: true
+  ai_cache_days: 30
+schema:
+  opencode_api_key: password?
+  opencode_model: str
+  opencode_reasoning_effort: list(low|high|default)
+  ai_suggest: bool?
+  ai_sense: bool?
+  ai_cache_days: int(0,)?
+  opencode_base_url: url?
