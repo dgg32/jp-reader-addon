@@ -9,6 +9,9 @@ Collected here until the next version bump; that release takes them under its ow
 - Furigana: a counter before いる is no longer read as 率いる (三匹いる was 三 + ひきいる; now さんびき + いる), nor a
   suffix before として as another word (食事用として, 思い出料としては).
 - Furigana: 分間 after a number takes the minute's sound: 十分間 じゅっぷんかん, 三分間 さんぷんかん.
+- iPhone: pulling the page down past its top no longer reveals the hidden top bar.
+- The chat has its own × to close it: on a phone it covers the text, and the top bar with its Chat button may be
+  hidden.
 - Clearing the text shows the top bar again, so its Paste button is in reach.
 - Furigana: 自分ち is 自分(じぶん) + ち ("my place"), no longer 自(じ) + 分ち(わかち).
 - Dictionary popup: the "|" between glosses is bold, in the accent colour and more widely spaced, so multi-word
