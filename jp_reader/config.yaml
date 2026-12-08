@@ -15,11 +15,14 @@ ingress_port: 8787
 panel_icon: mdi:book-open-page-variant
 panel_title: 読む
 # The dictionary is read from the image, not /data; these only keep leftovers of older versions (up to 1.2
-# copied it into /data) and the speech cache out of HA backups. Pins stay in.
+# copied it into /data), the speech cache and the sentences read (readlog.py: the books' text) out of HA backups,
+# which may be uploaded off the device. Pins stay in.
 backup_exclude:
   - "*.sqlite"
   - "*.tmp"
   - "tts"
+  - "read_sentences.txt"
+  - "read_snapshot.txt"
 options:
   opencode_api_key: ""
   opencode_model: gpt-6-luna

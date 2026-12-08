@@ -4,6 +4,11 @@
 
 Collected here until the next version bump; that release takes them under its own heading.
 
+- Reopening or reloading a text is about 20× faster: the server keeps what it analyzed (up to ~32 MB).
+- Furigana and lookups: 曲って after の is 曲(きょく) + って; あらぬ, いらぬ open their adjectives; やってきた opens
+  やって来る; セリちゃんと is ちゃん + と; の後に reads あと; かもしれない, つまらない, たまらない open their own entries.
+- Backups: the sentences you read (kept as test material in /data/read_sentences.txt) are left out of HA
+  backups, like the speech cache.
 - Furigana: kanji numbers with units are read as one number. 百十歳 is ひゃくじゅっさい (was 百 + 十歳 とおさい),
   百十八歳 ひゃくじゅうはっさい, 八十二歳 splits as 八十二 + 歳, 一千万 いっせんまん.
 - Furigana: a counter before いる is no longer read as 率いる (三匹いる was 三 + ひきいる; now さんびき + いる), nor a
