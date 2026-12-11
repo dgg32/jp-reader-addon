@@ -5,7 +5,8 @@ Open **読む** from the sidebar, paste Japanese text, and click any word to loo
 ## Configuration
 
 - **opencode_api_key**: your OpenCode API key, for translation, chat and the AI reading check.
-- **opencode_model**, **opencode_reasoning_effort**: the model the AI features use.
+- **opencode_model**, **opencode_reasoning_effort**: the model the AI features use, and how long it thinks
+  (default `low`; `model` leaves it to the model, which is slower).
 - **ai_suggest**: turn off to save tokens. The AI reading check then no longer corrects readings it had no
   choice for.
 - **ai_sense**: turn off to stop the "✓ fits this sentence" mark, which asks the model about most words clicked.

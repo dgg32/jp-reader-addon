@@ -33,7 +33,7 @@ options:
 schema:
   opencode_api_key: password?
   opencode_model: str
-  opencode_reasoning_effort: list(low|high|default)
+  opencode_reasoning_effort: list(low|high|model)
   ai_suggest: bool?
   ai_sense: bool?
   ai_cache_days: int(0,)?
