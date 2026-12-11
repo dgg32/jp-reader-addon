@@ -4,6 +4,11 @@
 
 Collected here until the next version bump; that release takes them under its own heading.
 
+- A lookup no longer fails now and then with "502: Bad Gateway": the server keeps idle connections open longer than
+  Home Assistant reuses them, and the page retries the rare one left.
+- iPhone Home Screen: back from the background, the reader works again without switching panels. When Home
+  Assistant refuses the old session (401), the page asks HA for a new one itself, or waits up to ~75 s for HA to
+  renew it ("Reconnecting to Home Assistant…").
 - Reopening or reloading a text is about 20× faster: the server keeps what it analyzed (up to ~32 MB).
 - Furigana and lookups: 曲って after の is 曲(きょく) + って; あらぬ, いらぬ open their adjectives; やってきた opens
   やって来る; セリちゃんと is ちゃん + と; の後に reads あと; かもしれない, つまらない, たまらない open their own entries.
