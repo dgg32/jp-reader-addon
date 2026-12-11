@@ -1,6 +1,6 @@
 # Home Assistant add-on: 読む Japanese reader. See ha-addon/README.md for installing it.
 name: 読む Japanese Reader
-version: "1.7.1"
+version: "1.7.2"
 image: ghcr.io/dgg32/jp-reader-addon-{arch}
 slug: jp_reader
 description: Japanese reader with furigana, Jitendex lookup, translation and chat

@@ -1,9 +1,8 @@
 # Changelog
 
-## Unreleased
+## 1.7.2
 
-Collected here until the next version bump; that release takes them under its own heading.
-
+- The add-on's Log shows the commit it was built from, and its image is tagged with it (sha-…).
 - A lookup no longer fails now and then with "502: Bad Gateway": the server keeps idle connections open longer than
   Home Assistant reuses them, and the page retries the rare one left.
 - iPhone Home Screen: back from the background, the reader works again without switching panels. When Home
