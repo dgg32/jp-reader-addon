@@ -1,5 +1,29 @@
 # Changelog
 
+## 1.8.0
+
+- Dictionary popup: a taru-adjective before a noun is one word. 泰然たる opens 泰然 ("calm, composed") marked
+  "attributive (-taru)", no longer the たる of 教師たる者 ("one who is a teacher"). The same goes for 堂々たる,
+  確固たる, 断固たる and the like.
+- 様子を見に行く / 様子を見に来る ("go and see how someone is") no longer open the idiom 様子を見る ("wait and see").
+- Furigana and lookups: そうはいっても and 〜にはいってある are は + 言って, no longer はいる; はいってください is
+  入って, not はい ("yes") + って.
+- お-words in kana open their own entries: おつり お釣り, おかえりなさい(ませ) お帰りなさい, おいでです お出で.
+- ずらかろう opens ずらかる, no longer the suffix づらい.
+- The popup's reading follows the furigana: 描けます shows か in both, no longer えが in the popup.
+- Furigana: 頃 after a number or a time is ごろ (１１時頃, １８３０年頃), and 年頃 (としごろ, "age") no longer
+  swallows it. 沿い after a noun is ぞい (メインストリート沿い).
+- Furigana: 七五三 is しちごさん and 三三五五 さんさんごご, no longer read as numbers. 夜間狩り is 夜間 + 狩り, no
+  longer the compound やかんがり.
+- Kana words join into their dictionary entries: いじわる 意地悪, ねじまわし, まゆつばもの, とてつもない,
+  あてもなく, ですらない (ですら, not 擦る), かもしれない after いい (not the interjection いいか).
+- 嫌気がさして, 魔がさして, 日がさしてきた open their さす expressions, no longer the adverb さして;
+  うつらうつらとしている is と + している, not として.
+- 削らされた and other short causative-passives open their verb (削る).
+- Keyboard: B translates the sentence in the open popup (was T).
+- Under the hood: the analysis is split into smaller modules, and each rule can be counted and switched off to
+  measure what it changes.
+
 ## 1.7.2
 
 - The add-on's Log shows the commit it was built from, and its image is tagged with it (sha-…).
