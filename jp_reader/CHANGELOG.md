@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.8.2
+
+- The AI reading check starts with the words on screen, so the furigana you are reading settles sooner; the paragraphs
+  further down follow.
+- The AI is no longer asked about people's names, which it could only guess: pin the reading the book gives
+  (**Use** in the popup's Names section). Words that can also be a name (円) are still checked.
+- The page starts faster, most of all through Home Assistant: its scripts load together, and the text no longer waits
+  for the settings.
+- Read aloud speaks a name as its furigana shows it.
+- Numbers (三十二) are no longer sent to the AI with people's names as choices.
+
 ## 1.8.1
 
 - この/その/あの, ご and お no longer swallow the next word as another word that sounds alike: この五月 (not この期),
