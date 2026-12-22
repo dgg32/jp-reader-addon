@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.8.1
+
+- この/その/あの, ご and お no longer swallow the next word as another word that sounds alike: この五月 (not この期),
+  その紙 (not その上), その法案, ご心配, お着き.
+- Furigana: ひと箱 はこ (not ばこ), 25万分の1 shows いち over the 1, 頃 after a noun is ごろ (先週頃, 夕方頃).
+- Furigana: 年下 after a number is ねんした (5年下), no longer としした.
+- The AI reading check asks only about words that are likely to be misread, so its requests are shorter.
+- Under the hood: one-word fixes are a table with a tested example each, and the page's words are changed in one place.
+
 ## 1.8.0
 
 - Dictionary popup: a taru-adjective before a noun is one word. 泰然たる opens 泰然 ("calm, composed") marked
