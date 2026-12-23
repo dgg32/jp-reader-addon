@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.8.3
+
+- Pinning a name in the middle of a long text keeps your place; the page used to jump away from the word.
+- Furigana: no kanji is left bare. One that no dictionary reads alone (胆摘) shows its usual reading in compounds, marked
+  as a guess, and 目をつむる, 誰もかも and the like show theirs.
+- Furigana: a noun right after another is voiced: 銀座通り どおり, 犬小屋作り づくり, ２０％引き びき, 混雑振り ぶり,
+  奨励賞止まり どまり (三通り stays とおり).
+- Furigana: 道を行った is いった (柔道を行った stays おこなった), 木の下 きのした, 貴女 あなた, 階 かい, 梁 はり, お父上 ちちうえ.
+- Names with 髙 and 𠮷 (髙橋, 𠮷野) are read and looked up like 高 and 吉; rare kanji such as 𩸽 can be tapped.
+- Words cut in the wrong place: カトリック教徒となった (was 徒となる), ほうれん草の根, 内緒話してる, 奏で続ける.
+
 ## 1.8.2
 
 - The AI reading check starts with the words on screen, so the furigana you are reading settles sooner; the paragraphs
