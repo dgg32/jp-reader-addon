@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.8.4
+
+- Words such as アレ, ハメる, クズカゴ and 連ちゃん opened an empty popup; they now open their dictionary entry.
+- The popup lists each entry once: a kana word such as かける repeated the same senses for every kanji spelling (掛ける,
+  懸ける). The spellings are still under "forms".
+- おりしも (折しも, "just then") is one word; it was cut as おりし + も and opened "loom".
+- A damaged file of pinned readings is kept aside (`pinned_readings.<time>.bad`) instead of being overwritten by the next pin.
+
 ## 1.8.3
 
 - Pinning a name in the middle of a long text keeps your place; the page used to jump away from the word.
