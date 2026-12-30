@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.8.5
+
+- iPhone and iPad: a selection can be dragged back over a word with furigana at the start of a line (毎日, 大型); it used
+  to stop after the word unless the finger was exactly on the kanji.
+
 ## 1.8.4
 
 - Words such as アレ, ハメる, クズカゴ and 連ちゃん opened an empty popup; they now open their dictionary entry.
