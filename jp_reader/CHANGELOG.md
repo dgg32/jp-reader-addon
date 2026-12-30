@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.8.6
+
+- After an update the iPhone app could go on using an old script with the new stylesheet; with 1.8.5 that hid the furigana
+  of a highlighted sentence. The page now always loads files of one version.
+
 ## 1.8.5
 
 - iPhone and iPad: a selection can be dragged back over a word with furigana at the start of a line (毎日, 大型); it used
