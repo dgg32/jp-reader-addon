@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.9.0
+
+- Mac: a page open in Apple Books can be added below the text with one hotkey (⌃⌥⌘V), without selecting or copying. It
+  needs the small menu bar app in `tools/` of the repository (see the README). Pasting with ⌘V still replaces the text.
+- Adding a page keeps the text, readings and chat already there. A page sent twice, and a paragraph that runs over a
+  page turn, appear once.
+
 ## 1.8.6
 
 - After an update the iPhone app could go on using an old script with the new stylesheet; with 1.8.5 that hid the furigana
