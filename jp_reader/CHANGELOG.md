@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.9.1
+
+- あいまって in kana is one word (相まって, "combined with"), not あい + まって.
+- Mac: Books to Reader has an icon, and appears in the Dock with a dot while it runs. macOS asks for its permissions
+  again after the app is rebuilt.
+
 ## 1.9.0
 
 - Mac: a page open in Apple Books can be added below the text with one hotkey (⌃⌥⌘V), without selecting or copying. It
