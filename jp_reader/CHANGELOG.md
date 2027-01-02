@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.9.3
+
+- おでこ, かわいがって, めんどくさがって, いたがる and other がる words in kana are one word each, with their own entry.
+- さびしがりだ and 寂しがりな: だ and な are no longer part of the word. 嫌がらせ opens the noun only; 嫌がらせた is the verb.
+- 少しの間 reads あいだ, not ま.
+- ぴょくぴょく and other repeated kana words the dictionary lacks are one word; the popup shows similar words (ぴょこぴょこ)
+  and says that they are only similar.
+- Analysis takes about 11 % less processor time when readings are pinned, 3.5 % less without.
+- Mac: Books to Reader no longer adds 〓 for a picture or a paragraph of the page before, and sends the two pages of a
+  vertical book in reading order. Rebuild the app to get this (see the README).
+
 ## 1.9.2
 
 - 説明して was read ときあかして; also 代物 (しろもの), 男手 (おとこで) and 額の汗 (ひたい).
