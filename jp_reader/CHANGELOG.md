@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.9.2
+
+- 説明して was read ときあかして; also 代物 (しろもの), 男手 (おとこで) and 額の汗 (ひたい).
+- にとって, ちょっとした, あいかわらず, ふたつ, ありうる and a few more are one word each, with their own entry.
+- Adding pages: two pages sent at once to an empty reader both arrive, and no text is lost when the server does not
+  answer or its answer breaks off. A paragraph that starts with 抜粋 no longer cuts off the rest of a pasted text.
+- The server starts about 0.2 s sooner and no longer pauses for 0.1 s now and then to clean up memory.
+
 ## 1.9.1
 
 - あいまって in kana is one word (相まって, "combined with"), not あい + まって.
